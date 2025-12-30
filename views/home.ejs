@@ -1,0 +1,18 @@
+<%- include('partials/header') -%>
+
+<h1>Home</h1>
+<h3>This blog is for learners, creators, and anyone who enjoys discovering something new. Whether you’re here to solve a problem or just explore, you’re in the right place.</h3>
+<h3><strong>👉 Start reading, stay curious, and enjoy the journey.</strong></h3>
+
+<% posts.forEach(post => { %>
+  <h1><%= post.title %></h1>
+
+  <h3>
+    <%= post.content.substring(0, 100) %>...
+  </h3>
+
+  <a href="/posts/<%= post.title %>">Read more</a>
+<% }) %>
+
+<%- include('partials/footer') -%>
+
